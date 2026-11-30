@@ -5,6 +5,7 @@
     <link rel="stylesheet" href="styles.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src ="products.js" defer></script>
 
     <title>North Star Bakery - Products</title>
 </head>
@@ -12,12 +13,14 @@
 <body>
 
     <header>
-
-        <h1>North Star Bakery - Products</h1>
+        <a class="cart-hyperlink"
+        href = "cart.html"
+        aria-label = "Go to wishlist">🛒Cart🛒</a>
 
         <img src="pictures/pictures/bakery-logo_c.png"
              alt="North Star Bakery Logo"
-             width="300">
+             width="150">
+        <h1>North Star Bakery - Products</h1>
 
         <nav>
             <ul>
@@ -27,11 +30,9 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
-
     </header>
 
     <main>
-
         <section>
             <hr class = "index-divider-top">
             <h2>Breads</h2>
@@ -44,9 +45,23 @@
             <p>Our sourdough bread is baked fresh and has a crisp crust with a soft center.</p>
             <p>Price range: $6 - $9</p>
 
+            <button 
+                type = "button" 
+                class = "cart-button" 
+                data-item = "Sourdough">
+                Add to cart 
+            </button>
+
             <h3>Whole Grain Bread</h3>
             <p>A hearty bread made with whole grains and fresh ingredients</p>
             <p>Price range: $7 - $10</p>
+
+            <button 
+                type ="button" 
+                class ="cart-button" 
+                data-item = "Whole Grain Bread"> 
+                Add to cart 
+            </button>
         </section>
 
 
@@ -61,9 +76,23 @@
             <p>Flaky and buttery croissants baked fresh each morning with optional filling.</p>
             <p>Price range: $5 - $8</p>
 
+            <button 
+                type ="button" 
+                class ="cart-button" 
+                data-item = "Croissants"> 
+                Add to cart 
+            </button>
+
             <h3>Seasonal Pastries</h3>
             <p> A rotating selection of pastries made with seasonal flavors. </p>
             <p>Price range: $8 - $15</p>
+
+            <button 
+                type ="button" 
+                class ="cart-button" 
+                data-item = "Seasonal Pastries"> 
+                Add to cart 
+            </button>
         </section>
 
 
@@ -78,8 +107,15 @@
                 and other special occasions.
             </p>
             <p>Price range: $30 - $100+</p>
+
+            <button 
+                type ="button" 
+                class ="cart-button" 
+                data-item = "Custom Cake"> 
+                Add to cart 
+            </button>
         </section>
-</main>
+    </main>
 
     <footer>
         <hr class = "index-divider-bottom">
